@@ -1,0 +1,11 @@
+.carousel-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .slick-slide img {
+    width: 100%;
+    mask-image: linear-gradient(to right, transparent, black 75%);
+  }
+  
